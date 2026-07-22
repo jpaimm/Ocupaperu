@@ -1,0 +1,29 @@
+# Base de datos del CRUD (se regenera sola; efímera en Streamlit Cloud)
+consultas.db
+
+# Entorno virtual local
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Notebooks: checkpoints
+.ipynb_checkpoints/
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secretos de Streamlit (NUNCA subir credenciales)
+.streamlit/secrets.toml
+
+# Figuras temporales del reporte
+fig/
+pg-*.jpg
+*.pdf
