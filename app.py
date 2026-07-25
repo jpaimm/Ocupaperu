@@ -255,7 +255,7 @@ with p1:
         st.plotly_chart(fig, use_container_width=True)
 
     st.markdown("---")
-    st.subheader("🔵 Clustering de TEMPORADAS (K-means, k=3)")
+    st.subheader("🔵 Clustering de TEMPORADAS")
     st.caption("Silueta = 0.499 — el clustering principal. Agrupa los 12 meses por perfil de demanda.")
 
     t = temporadas.reset_index()
