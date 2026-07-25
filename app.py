@@ -261,7 +261,7 @@ with p1:
     t = temporadas.reset_index()
     t["MES_NOM"] = t.MES.map(MESES)
     t["CLUSTER"] = t.CLUSTER.astype(str)
-    fig = px.bar(t, x="MES_NOM", y="TNOH", color="CLUSTER",
+    fig = px.scatter(t, x="MES_NOM", y="TNOH", color="CLUSTER",
                  title="Temporadas turísticas identificadas",
                  color_discrete_sequence=PALETA, labels={"TNOH": "TNOH promedio (%)", "MES_NOM": ""})
     st.plotly_chart(fig, use_container_width=True)
