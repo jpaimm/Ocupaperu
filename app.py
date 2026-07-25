@@ -272,7 +272,7 @@ with p1:
                  f"{temporadas[temporadas.CLUSTER == c].TNOH.mean():.1f}%")
 
     st.markdown("---")
-    st.subheader("🔵 Clustering de DEPARTAMENTOS (K-means vs DBSCAN)")
+    st.subheader("🔵 Clustering de DEPARTAMENTOS")
     st.caption("Silueta K-means = 0.287 · DBSCAN = 0.143 → K-means gana, pero la estructura "
                "es más débil que la de temporadas.")
 
