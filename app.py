@@ -203,7 +203,7 @@ def predecir(departamento, clase, categoria, mes, anio):
 # CABECERA
 # ──────────────────────────────────────────────────────────────
 st.title("🏨 OcupaPerú")
-st.caption("Predicción de ocupación hotelera en el eje andino (Cusco–Puno–Arequipa) · "
+st.caption("Predicción de ocupación hotelera· "
            "modelo nacional sobre 25 departamentos · MINCETUR 2015–2025")
 
 c1, c2, c3, c4 = st.columns(4)
